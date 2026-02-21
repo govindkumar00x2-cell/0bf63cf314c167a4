@@ -1,0 +1,58 @@
+# Subtitles for [Toonworld4all] The Amazing World of Gumball S01E13 480p
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/1d89326dc14a39870bcf6c88cc081e6e.ass
+Filename: 153057fe356cd005_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: chi
+Title: Chinese Simplified
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/dda23db033e84ed0d5dfb5a0f7c21c87.ass
+Filename: bbfb45d6379b9ee8_chi_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: chi
+Title: Chinese Traditional
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/7d4b40a8714582a3b8228fb1506b4043.ass
+Filename: a3e5340c4fbba217_chi_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Hindi
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/ffc4eef85ed2be297b8735d675616502.ass
+Filename: 1fa51185e48af1ce_hin_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Indonesian
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/f4fffa5c5aeff7a354f9f312c5e9d33f.ass
+Filename: 8c8b6b7bb7d04d80_eng_4.ass
+
+--------------------------------------------------------------------------------
+
+Language: tha
+Title: Thai
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/3ed83762138936f71497e13085b17049.ass
+Filename: 2c529c26edd5f4a7_tha_5.ass
+
+--------------------------------------------------------------------------------
+
+Language: vie
+Title: Vietnamese
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/e6b2c03b6089ac1118f3dee7d4b4af5d.ass
+Filename: 2005b6de976a56bb_vie_6.ass
+
+--------------------------------------------------------------------------------
+
